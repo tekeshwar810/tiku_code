@@ -1,0 +1,22 @@
+{
+  "name": "tiku_code",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tekeshwar810/tiku_code.git"
+  },
+  "keywords": [
+    "npm"
+  ],
+  "author": "tiku",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/tekeshwar810/tiku_code/issues"
+  },
+  "homepage": "https://github.com/tekeshwar810/tiku_code#readme"
+}
